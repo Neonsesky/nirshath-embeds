@@ -1472,7 +1472,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid #E5DDCC;font-size:1
 <p class="eyebrow">Stay &amp; Stock · trip memory</p>
 <h1>Our staycation <em>kitchen</em></h1>
 <p class="lede">Tuesday 1 – Saturday 5 December 2026. Everything we planned, cooked and shopped for.</p>
-<div class="stats"><div><b>${cooked}</b><span>meals cooked</span></div><div><b>${extras}</b><span>desserts &amp; extras</span></div><div><b>${L.active.length}</b><span>things on the big shop</span></div><div><b>${L.shared}</b><span>shared ingredients</span></div></div>
+<div class="stats"><div><b>${cooked}</b><span>${cooked === 1 ? 'meal' : 'meals'} cooked</span></div><div><b>${extras}</b><span>${extras === 1 ? 'dessert or extra' : 'desserts &amp; extras'}</span></div><div><b>${L.active.length}</b><span>${L.active.length === 1 ? 'thing' : 'things'} on the big shop</span></div><div><b>${L.shared}</b><span>shared ${L.shared === 1 ? 'ingredient' : 'ingredients'}</span></div></div>
 ${days}
 ${snack ? `<div class="day"><h2>Snacks &amp; drinks<span>all stay</span></h2>${snack}</div>` : ''}
 ${shop ? `<div class="shop"><h2>The big shop<span>${L.active.length} items</span></h2><div class="aisles">${shop}</div></div>` : ''}
